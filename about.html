@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Bhavani</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .skill-item {
+            background: var(--secondary-bg);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.8rem;
+        }
+        .skill-bar {
+            height: 8px;
+            background: var(--card-bg);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .skill-progress {
+            height: 100%;
+            background: var(--accent-color);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BHAVANI<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="education.html" class="nav-link">Education</a></li>
+                    <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-load container section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-subtitle">Discovery</span>
+            <h2 class="section-title">About My Journey</h2>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-text" data-aos="fade-right">
+                <p class="hero-desc">
+                    I am a recent <strong>Bachelor of Computer Applications (BCA)</strong> graduate with a passion for software development. 
+                    My journey began with a curiosity for how logic translates into functional applications, which led me to specialize in Java and web technologies.
+                </p>
+                <p class="hero-desc">
+                    I believe in continuous learning and pushing the boundaries of what's possible with code. 
+                    Whether it's optimizing a backend algorithm or crafting a pixel-perfect frontend, I approach every project with dedication and a focus on quality.
+                </p>
+                <div class="hero-btns">
+                    <a href="Resume.docx" download class="btn btn-primary">Download CV <i class="fas fa-file-download"></i></a>
+                </div>
+            </div>
+            
+            <div class="about-stats" data-aos="fade-left">
+                <div class="card">
+                    <h3 style="margin-bottom: 1rem; color: var(--accent-color);">Technical Arsenal</h3>
+                    <div class="skills-list">
+                        <div class="skill-item" style="margin-bottom: 1rem;">
+                            <div class="skill-header">
+                                <span>Java Development</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item" style="margin-bottom: 1rem;">
+                            <div class="skill-header">
+                                <span>Frontend (HTML/CSS/JS)</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Database (MySQL)</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills-grid" data-aos="fade-up">
+            <div class="card">
+                <i class="fas fa-laptop-code fa-2x" style="color: var(--accent-color); margin-bottom: 1rem;"></i>
+                <h3>Web Dev</h3>
+                <p style="color: var(--text-secondary);">Creating responsive and interactive user interfaces using modern standards.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-database fa-2x" style="color: var(--accent-color); margin-bottom: 1rem;"></i>
+                <h3>Backend</h3>
+                <p style="color: var(--text-secondary);">Designing robust server-side logic and database schemas for scalability.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-vial fa-2x" style="color: var(--accent-color); margin-bottom: 1rem;"></i>
+                <h3>Problem Solving</h3>
+                <p style="color: var(--text-secondary);">Analyzing complex requirements and delivering efficient algorithmic solutions.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="footer-copy">&copy; 2024 Bhavani. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>

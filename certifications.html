@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications | Bhavani</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .cert-card {
+            background: var(--secondary-bg);
+            border: 1px solid var(--border-color);
+            padding: 2rem;
+            border-radius: 20px;
+            text-align: center;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+        }
+        .cert-card:hover {
+            border-color: var(--accent-color);
+            transform: translateY(-10px);
+        }
+        .cert-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--card-bg);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            color: var(--accent-color);
+            font-size: 2rem;
+            border: 1px solid var(--border-color);
+        }
+        .cert-issuer {
+            color: var(--accent-color);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        .cert-date {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            margin-top: 1rem;
+            display: block;
+        }
+        .view-cert {
+            margin-top: 1.5rem;
+            padding: 0.6rem 1.2rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BHAVANI<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="education.html" class="nav-link">Education</a></li>
+                    <li><a href="certifications.html" class="nav-link active">Certifications</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-load container section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-subtitle">Credentials</span>
+            <h2 class="section-title">Certifications & Awards</h2>
+        </div>
+
+        <div class="cert-grid">
+            <!-- Cert 1 -->
+            <div class="cert-card" data-aos="zoom-in">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                <span class="cert-issuer">Oracle Academy</span>
+                <h3>Java Programming Masterclass</h3>
+                <p style="color: var(--text-secondary); margin-top: 0.5rem;">Comprehensive certification covering core Java, JDBC, and object-oriented design patterns.</p>
+                <span class="cert-date">Issued Jan 2024</span>
+                <a href="#" class="btn btn-outline view-cert">View Certificate <i class="fas fa-external-link-alt"></i></a>
+            </div>
+
+            <!-- Cert 2 -->
+            <div class="cert-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="cert-icon"><i class="fas fa-code"></i></div>
+                <span class="cert-issuer">FreeCodeCamp</span>
+                <h3>Responsive Web Design</h3>
+                <p style="color: var(--text-secondary); margin-top: 0.5rem;">Verified skills in HTML5, CSS3, and modern responsive layouts and accessibility.</p>
+                <span class="cert-date">Issued Nov 2023</span>
+                <a href="#" class="btn btn-outline view-cert">View Certificate <i class="fas fa-external-link-alt"></i></a>
+            </div>
+
+            <!-- Cert 3 -->
+            <div class="cert-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="cert-icon"><i class="fas fa-database"></i></div>
+                <span class="cert-issuer">Google / Coursera</span>
+                <h3>SQL for Data Analysis</h3>
+                <p style="color: var(--text-secondary); margin-top: 0.5rem;">Advanced SQL techniques, relational database management, and data manipulation.</p>
+                <span class="cert-date">Issued Aug 2023</span>
+                <a href="#" class="btn btn-outline view-cert">View Certificate <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="footer-copy">&copy; 2024 Bhavani. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>
